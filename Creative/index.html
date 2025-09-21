@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Canva Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide-container",style="position: relative; display: inline-block;">
+  <h1 class="app-title">Mini Canva Clone</h1>
+  <div class="slide-wrapper">
+    <button class="arrow" id="prevBtn">&#8592;</button>
+    <div class="container">
+      <div class="slides" id="slides">
+        <div class="slide s1">
+          <img src="image/slide1.png" class="slide-img">
+        </div>
+        <div class="slide s2">
+          <img src="image/slide2.jpg" class="slide-img">
+        </div>
+        <div class="slide s3 wedding">
+          <img src="image/slide3.png" class="slide-img">
+        </div>
+      </div>
+    </div>
+
+    <button class="arrow" id="nextBtn">&#8594;</button>
+    <div class="vertical-toolbar">
+      <select id="fontSelect">
+        <option value="Arial">Arial</option>
+        <option value="Verdana">Verdana</option>
+        <option value="Times New Roman">Times New Roman</option>
+      </select>
+
+      <input type="color" id="colorPicker" value="#000000">
+      <label>Font Size:
+        <input type="number" id="fontSize" min="10" max="100" value="20">
+      </label>
+
+      <button id="boldBtn"><b>Bold</b></button>
+      <button id="italicBtn"><i>Italic</i></button>
+      <button id="underlineBtn"><u>Underline</u></button>
+      <button id="addTextBtn">Add Text</button>
+      <button id="deleteTextBtn">Delete Selected Text</button>
+
+      <label>Upload Image:
+        <input type="file" id="imageUpload" accept="image/*">
+      </label>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
